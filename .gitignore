@@ -1,0 +1,22 @@
+# Binaries
+/logscrub
+/bin/
+/dist/
+*.exe
+*.out
+*.test
+
+# Coverage & profiling
+coverage.out
+coverage.html
+*.prof
+
+# Local mapping files (may contain raw secrets!)
+*map*.json
+*.scrubmap
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
